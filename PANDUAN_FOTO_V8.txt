@@ -1,0 +1,30 @@
+ECOTANGERANG V8 — FOTO DOKUMENTASI
+
+VERSI INI MEMPERBAIKI JALUR FOTO
+- Foto dari laman dokumentasi nyata dicoba otomatis melalui URL aslinya.
+- Jika situs asal membatasi hotlink, aplikasi mencoba URL pengiriman gambar alternatif.
+- Jika Anda memasukkan foto JPG ke folder assets/foto, foto lokal didahulukan.
+- Foto yang tidak tersedia tidak menyebabkan tata letak rusak.
+
+UNTUK MEMASANG EMPAT FOTO PERSIS SEPERTI FOTO YANG ANDA KIRIM DI CHAT
+Simpan berkas JPG/PNG asli dari foto tersebut, kemudian letakkan di folder assets/foto:
+  sampul.jpg = foto udara TPA Rawa Kucing
+  pendahuluan.jpg = foto pekerja sampah di bawah atap
+  bank-sampah-sekolah.jpg = foto pemanfaatan bahan bekas bersama siswa
+  tps.jpg = foto truk merah dan alat berat di lokasi pembuangan
+
+Jangan hanya mengganti ekstensi .png menjadi .jpg; konversikan melalui aplikasi Foto/Paint jika perlu.
+Foto asli yang ditampilkan di chat belum dapat diambil sebagai berkas lokal dari lampiran dalam sesi ini.
+
+SUMBER FOTO ONLINE SAAT BELUM ADA BERKAS LOKAL
+- TPA Rawa Kucing: Pemerintah Kota Tangerang / IDN Times
+- Pendahuluan: Berita Nasional / Bisnis Indonesia
+- Sekolah: Dokumentasi aktivitas bank sampah / sosialisasi bank sampah sekolah
+- TPS: Pemerintah Kota Tangerang (dokumentasi penertiban TPS liar Cikokol; bukan TPS Jalan Juanda)
+- Bank Sampah Masyarakat: video dokumenter Tangerang TV
+- TPS3R: Lensa Banten
+
+Hindari mengeklaim foto ilustrasi sebagai foto lokasi yang tepat. Cantumkan kredit/izin penggunaan sesuai sumber.
+Untuk publikasi dengan foto TERJAMIN tampil, simpan dan sertakan berkas foto asli pada paket ZIP.
+
+Buka index.html dari folder lengkap dan pastikan internet aktif untuk foto daring dan peta dasar.

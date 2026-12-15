@@ -1,0 +1,20 @@
+PANDUAN FOTO — ECOTANGERANG V7
+
+Versi V7 hanya mengubah penempatan foto dan menghapus dua kotak yang diminta.
+
+Untuk menggunakan KEEMPAT FOTO PERSIS dari percakapan, simpan masing-masing foto asli (bukan tangkapan layar yang berisi teks) ke dalam folder ini memakai nama berikut:
+
+  sampul.jpg                 = foto aerial TPA Rawa Kucing (gambar nomor 2 yang dipilih)
+  pendahuluan.jpg            = foto pekerja kebersihan di bangunan beratap (gambar nomor 4)
+  bank-sampah-sekolah.jpg    = foto edukasi daur ulang dengan siswa dan guru (gambar nomor 7)
+  tps.jpg                    = foto truk sampah merah dan alat berat (gambar nomor 9)
+
+Gambar lainnya tidak diganti:
+  bank-sampah-masyarakat.jpg (opsional)
+  tps3r.jpg (opsional)
+
+Foto asli dalam pesan percakapan tidak masuk sebagai berkas terpisah ke lingkungan pembuat ZIP ini. Oleh sebab itu, foto tepat dari pesanmu belum dapat disalin sebagai file dalam ZIP; gambar fallback ditampilkan dari sumber web hingga empat foto lokal ditambahkan. Untuk tampilan persis, tambahkan empat file tersebut. Ganti namanya sesuai daftar, tetapi konversi dulu ke JPG bila sumber berformat PNG atau WEBP.
+
+Simpan sumber foto dan ikuti ketentuan hak pakai; foto TPS pada halaman ini menjadi ILUSTRASI karena lokasi foto bukan TPS Jalan Juanda.
+Setelah foto lokal terpasang, buka index.html dan segarkan dengan Ctrl+F5.
+Publikasikan dengan mengunggah SELURUH folder situs berisi index.html, app.js, style.css, data dan assets.
